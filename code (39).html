@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifePocket — Sign Up</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'lilac-mist': '#E7C9EA',
+        'peach-blush': '#F1DDD6',
+        'canvas-fade': '#F2F1F3',
+        'lime-pulse': '#C9DB7A',
+        'on-lime-pulse': '#17161A',
+        'ink-black': '#17161A',
+        'priority-low': '#1E6B3A',
+        'priority-low-bg': '#E6F4EA',
+        'priority-medium': '#B45309',
+        'priority-medium-bg': '#FEF3C7',
+        'priority-high': '#B91C1C',
+        'priority-high-bg': '#FEE2E2',
+        'success': '#1E6B3A',
+        'on-success': '#FFFFFF',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'light-primary': '#17161A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2C2A30',
+        'light-on-primary-container': '#F2F1F3',
+        'light-secondary': '#56650F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C9DB7A',
+        'light-on-secondary-container': '#17161A',
+        'light-tertiary': '#6E5672',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F8D9FA',
+        'light-on-tertiary-container': '#27142C',
+        'light-background': '#F2F1F3',
+        'light-on-background': '#17161A',
+        'light-surface': '#F2F1F3',
+        'light-on-surface': '#17161A',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F7F9',
+        'light-surface-container': '#EEEDEF',
+        'light-surface-container-high': '#E5E4E7',
+        'light-surface-variant': '#E5E1E7',
+        'light-on-surface-variant': '#5A5860',
+        'light-outline': '#79767B',
+        'light-outline-variant': '#D5D2D8',
+        'dark-primary': '#E5E1E7',
+        'dark-on-primary': '#17161A',
+        'dark-primary-container': '#2C2A30',
+        'dark-on-primary-container': '#F2F1F3',
+        'dark-secondary': '#C9DB7A',
+        'dark-on-secondary': '#17161A',
+        'dark-secondary-container': '#404C00',
+        'dark-on-secondary-container': '#E7FA95',
+        'dark-background': '#17161A',
+        'dark-on-background': '#F2F1F3',
+        'dark-surface': '#17161A',
+        'dark-on-surface': '#F2F1F3',
+        'dark-surface-container-lowest': '#1F1E24',
+        'dark-surface-container-low': '#26252B',
+        'dark-surface-container': '#2E2D34',
+        'dark-surface-container-high': '#38373F',
+        'dark-on-surface-variant': '#C9C5CB',
+        'dark-outline': '#938F95',
+        'dark-outline-variant': '#48464B',
+      },
+      borderRadius: {
+        'sm': '10px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="font-body text-light-on-surface bg-light-background antialiased">
+  <main class="min-h-[884px] w-full max-w-[390px] mx-auto bg-gradient-to-b from-lilac-mist via-peach-blush to-canvas-fade px-page-margin py-gutter-xl flex flex-col justify-between gap-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <div class="flex flex-col gap-gutter-xl">
+      <header class="w-full flex items-center justify-between pt-gutter-sm">
+        <!-- COMPONENT: button-icon -->
+        <a href="../onboarding-4/OnboardingReady.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Go back" class="w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center shadow-sm hover:bg-light-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        </a>
+        <span data-design-text-token="label-md" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-lowest/90 text-light-on-surface font-label text-label-md shadow-sm">
+          LifePocket
+        </span>
+      </header>
+
+      <div class="flex flex-col gap-gutter-sm px-gutter-xs">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" class="font-headline text-display-lg-mobile text-light-on-surface text-balance">
+          <span data-design-text-token="display-lg-mobile" class="block font-normal">Create Your</span>
+          <span data-design-text-token="display-lg-mobile" class="block font-extrabold">LifePocket</span>
+        </h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          Start organizing your documents, plans, and finances in seconds.
+        </p>
+      </div>
+
+      <!-- COMPONENT: card-elevated -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-xl bg-light-surface-container-lowest p-gutter-xl shadow-[0_8px_24px_-4px_rgba(23,22,26,0.06)] flex flex-col gap-gutter-lg">
+        <form action="../email-verification/EmailVerification.html" class="flex flex-col gap-gutter-lg">
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full name</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-gutter-lg pointer-events-none" aria-hidden="true">person</span>
+              <input type="text" placeholder="Nadia Rahman" autocomplete="name" class="w-full min-h-[52px] pl-12 pr-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/15 focus:bg-light-surface-container-lowest transition-colors duration-state-change">
+            </div>
+          </label>
+
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="w-full flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email address</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-gutter-lg pointer-events-none" aria-hidden="true">mail</span>
+              <input type="email" placeholder="nadia@lifepocket.app" inputmode="email" autocomplete="email" class="w-full min-h-[52px] pl-12 pr-gutter-lg rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/15 focus:bg-light-surface-container-lowest transition-colors duration-state-change">
+            </div>
+          </label>
+
+          <!-- COMPONENT: input-field-icon -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="password" class="w-full flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Password</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-gutter-lg pointer-events-none" aria-hidden="true">lock</span>
+              <input id="signup-password" type="password" placeholder="Minimum 8 characters" autocomplete="new-password" class="w-full min-h-[52px] pl-12 pr-12 rounded-md bg-light-surface-container-low border border-light-outline-variant text-body-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/15 focus:bg-light-surface-container-lowest transition-colors duration-state-change">
+              <button type="button" aria-label="Toggle password visibility" onclick="const i=document.getElementById(&#39;signup-password&#39;); i.type=i.type===&#39;password&#39;?&#39;text&#39;:&#39;password&#39;;" class="w-11 h-11 absolute right-1 rounded-full text-light-on-surface-variant inline-flex items-center justify-center hover:text-light-on-surface">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <div class="pt-gutter-xs">
+            <!-- COMPONENT: button-primary -->
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full min-h-14 px-gutter-xl rounded-full bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center justify-center shadow-sm hover:bg-light-primary-container transition-transform duration-state-change active:scale-[0.98]">
+              <span data-design-text-token="label-lg">Create Account</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="flex items-center gap-gutter-md" aria-hidden="true">
+          <span class="flex-1 h-px bg-light-outline-variant"></span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">or</span>
+          <span class="flex-1 h-px bg-light-outline-variant"></span>
+        </div>
+
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full min-h-14 px-gutter-xl rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg inline-flex items-center justify-center gap-gutter-md hover:bg-light-surface-container transition-transform duration-state-change active:scale-[0.98]">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.55-.2-2.27H12v4.3h6.45a5.52 5.52 0 0 1-2.39 3.62v3.01h3.87c2.26-2.08 3.56-5.15 3.56-8.66Z"></path>
+            <path fill="#34A853" d="M12 24c3.24 0 5.96-1.07 7.95-2.91l-3.87-3.01c-1.07.72-2.45 1.15-4.08 1.15-3.14 0-5.8-2.12-6.75-4.97H1.25v3.1A12 12 0 0 0 12 24Z"></path>
+            <path fill="#FBBC05" d="M5.25 14.26A7.2 7.2 0 0 1 4.87 12c0-.79.14-1.56.38-2.26V6.64H1.25A12 12 0 0 0 0 12c0 1.94.46 3.77 1.25 5.36l4-3.1Z"></path>
+            <path fill="#EA4335" d="M12 4.77c1.76 0 3.34.61 4.59 1.8l3.44-3.44C17.95 1.19 15.23 0 12 0A12 12 0 0 0 1.25 6.64l4 3.1C6.2 6.89 8.86 4.77 12 4.77Z"></path>
+          </svg>
+          <span data-design-text-token="label-lg">Continue with Google</span>
+        </button>
+      </article>
+    </div>
+
+    <footer class="w-full flex items-center justify-center pb-gutter-md">
+      <p class="font-body text-body-md text-light-on-surface-variant">
+        <span data-design-text-token="body-md">Already have an account?</span>
+        <a href="../login/Login.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface underline underline-offset-4 ml-gutter-xs py-gutter-sm inline-block">
+          Sign In
+        </a>
+      </p>
+    </footer>
+  </main>
+
+
+</body></html>
